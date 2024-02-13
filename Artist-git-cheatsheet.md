@@ -1,4 +1,4 @@
-This is little document to help artist use some git stuff. Mostly about pull requests.
+This is a small document to help artists use some git stuff. Mostly about pull requests.
 
 - [Pull request](#pull-request)
   - Where to make?
@@ -13,31 +13,31 @@ This is little document to help artist use some git stuff. Mostly about pull req
 
 # Pull request
 
-When you have commit on your branch, you need to make a pull request. This is done so others can check your work and intregrate it into the project.
+When you have a commit on your branch, you need to make a pull request. This is done so others can check your work and integrate it into the project.
 
 There are 2 ways to make a pull request:
 - [browser](#browser)
 - [github desktop (or other version control application)](#github-desktop)
 
 ## Browser
-After commiting your branch and going to the project repo, you will see the following:
+After committing your branch and going to the project repo, you will see the following:
 <details>
   <summary>Open a pull request suggestion</summary>
   
   ![image](https://github.com/bas-boop/Example/assets/70578065/76e6150b-32bf-46cd-9fa0-6d1b02cc932a)
 </details>
-Click on this green button. You can now go so the next step.
+Click on this green button. You can now go to the next step.
 
 [next step](#making-a-pull-request)
 
 ## Github desktop
-After commiting your branch you will see this blue button, click on it.
+After committing your branch you will see this blue button, click on it.
 <details>
   <summary>Make pull request button</summary>
   
   ![image](https://github.com/bas-boop/Example/assets/70578065/21f15059-7ef0-409f-a962-9ab999df2507)
 </details>
-You can now go so the next step.
+You can now go to the next step.
 
 [next step](#making-a-pull-request)
 
@@ -51,19 +51,19 @@ You can now go so the next step.
 
 When making a pull request you see something like this image above. You can do the following steps.
 
-- Assigin yourself (this will make easy to see whos pull request it is)
+- Assign yourself (this will make easy to see whose pull request it is)
 - Add labels (like a `art` or `ready for review` label)
 - If having only 1 commit, you can rename the pull request to the branch name. (In this case `art/poster-model`)
 - Add a reviewer, a lead artist or git master.
 - If needed, added a description. (List of assets added. Or tell the changes made to an existing asset.)
 
 <details>
-  <summary>Finnished pull request</summary>
+  <summary>Finished pull request</summary>
   
   ![image](https://github.com/bas-boop/Example/assets/70578065/464ae66d-df97-4565-9fc6-4e3dcc834a1b)
 </details>
 
-Now create the pull request and wait for someones review or approval.
+Now create the pull request and wait for someone's review or approval.
 
 ## Apply feedback
 
@@ -100,8 +100,8 @@ To fix this simply move the textures into the right folder.
 # Prefab
 Make art into prefab so it can be used. To do so, follow the steps:
 1. Have a Unity scene open.
-2. Drag your assets with all settings or textures ect ready.
-3. Drag your assest form the `hierarchy` window into the `project` window, this should be done with the correct folder open. (Prefab)
+2. Drag your assets with all settings or textures etc ready.
+3. Drag your assets form the `hierarchy` window into the `project` window, this should be done with the correct folder open. (Prefab)
 4. Test your prefab, if nothing wrong, make a commit.
 
 # Meta files
@@ -113,5 +113,5 @@ A meta file is an Unity auto generated file that will be made when adding any fi
   ![image](https://github.com/bas-boop/Example/assets/70578065/87bfdf17-f4e7-446e-98f2-a563cf89751b)
 </details>
 
-To fix this, simpley open Unity and commit the generated meta file.
-> This should not be a problem, because you need to test your art inside Unity before commiting.
+To fix this, simply open Unity and commit the generated meta file.
+> This should not be a problem, because you need to test your art inside Unity before committing.
