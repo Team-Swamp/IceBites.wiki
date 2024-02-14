@@ -8,6 +8,7 @@
    * For the new stuff that has been added
 6. Merge if pull request is approved
    * Approving is done by the lead artist, lead developer or git master
+7. The creator of the pull request will merge it.
 
 # Branch naming
 Every branch name is in English and are all lower case.
