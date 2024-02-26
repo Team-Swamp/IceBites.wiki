@@ -3,6 +3,8 @@ Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionali
 
 > A importend note, the following examples and explanmations are for both `Vector2` and `Vector3` except the Z axis.
 
+Writen by - Bas
+
 # Useage
 > When a '*' is added, it means it's only for `Vector3`.
 
