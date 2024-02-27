@@ -23,6 +23,13 @@ Writen by - Bas
 | `onStart` | An event for when starting counting |
 | `onReset` | An event for when reseting the timer |
 
+<details>
+  <summary>Timer class Unity inspector</summary>
+  
+  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/5731afc7-c8e0-439f-ab91-4bfe691c0f0f)
+  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70578065/7cf18728-7e18-4d26-99f2-fec861d51c29)
+</details>
+
 # Srouce
 
 You want to see how it works [Timer.cs](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/Timer.cs), there is also a custom [editor script](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Editor/TimerEditor.cs) for it. Also a sctruct for [timer data](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/Structs/TimerData.cs).
