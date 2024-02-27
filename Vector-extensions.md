@@ -6,6 +6,8 @@ Provides versatile extensions for `Vector2` and `Vector3`, enhancing functionali
 Writen by - Bas
 
 # Useage
+> Every method is public.
+
 > When a '*' is added, it means it's only for `Vector3`.
 
 > When a '?' is added, it means that it's optional.
