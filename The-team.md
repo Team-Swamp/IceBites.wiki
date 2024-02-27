@@ -8,6 +8,9 @@ This is a list of the team members with their rolls and what they have made.
 * [William Soijer](#william) - technical artist
 
 # Bas
+* []()
+* []()
+* []()
 
 # Dylan
 
