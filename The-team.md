@@ -2,13 +2,15 @@ This is a list of the team members with their rolls and what they have made.
 
 * [Bas de Reus](#bas) - Lead developer
 * [Dylan Vermeulen](#dylan) - Lead artist
-* [Lisa van Boven](#lisa) - Scrummaster & artist
+* [Lisa van Boven](#lisa) - Scrummaster & Artist
 * [Martijn van der Meer](#martijn) - Product owner & Developer
 * [Taquila van Houwelingen](#taquila) - Artist
 * [William Soijer](#william) - Technical artist & Developer
 
 # Bas
+
 Has made:
+
 * [Ad system](https://github.com/Team-Swamp/Project-VooDoo/wiki/Ad-system)
 * [Enum extensions](https://github.com/Team-Swamp/Project-VooDoo/wiki/Enum-extensions)
 * [NPC ordering](https://github.com/Team-Swamp/Project-VooDoo/wiki/NPC-ordering)
@@ -25,3 +27,5 @@ Has made:
 # Taquila
 
 # William
+
+- [Movement](https://github.com/Team-Swamp/Project-VooDoo/wiki/Movement)
