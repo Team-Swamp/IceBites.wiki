@@ -8,9 +8,13 @@ This is a list of the team members with their rolls and what they have made.
 * [William Soijer](#william) - technical artist
 
 # Bas
-* []()
-* []()
-* []()
+Has made:
+* [Ad system](https://github.com/Team-Swamp/Project-VooDoo/wiki/Ad-system)
+* [Enum extensions](https://github.com/Team-Swamp/Project-VooDoo/wiki/Enum-extensions)
+* [NPC ordering](https://github.com/Team-Swamp/Project-VooDoo/wiki/NPC-ordering)
+* [Scene switcher](https://github.com/Team-Swamp/Project-VooDoo/wiki/Scene-switcher)
+* [Timer](https://github.com/Team-Swamp/Project-VooDoo/wiki/Timer)
+* [Vector extensions](https://github.com/Team-Swamp/Project-VooDoo/wiki/Vector-extensions)
 
 # Dylan
 
