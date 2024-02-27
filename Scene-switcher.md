@@ -9,7 +9,8 @@ Writen by - Bas
 | Method | Return | Description |
 | ---------|----------|----------|
 | `LoadScene()` | `void` | Load the scene that is set (sceneToLoad property) |
-| `SetSceneToLoad()` | `void` | Set the sceneToLoad property to a new scene, if it's not in the build settings you will get an error |
+| `SetAndLoadScene()` | `void` | Set the sceneToLoad property to a new scene, if this succeeds it will load it, otherwise it will give an error |
+| `SetSceneToLoad()` | `bool` | Set the sceneToLoad property to a new scene, if it's not in the build settings you will get an error |
 | `SceneExists(string)` | `bool` | Looks at the build settings if the given scene is in it. |
 
 # Source
