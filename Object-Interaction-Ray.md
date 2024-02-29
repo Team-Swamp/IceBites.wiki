@@ -21,5 +21,5 @@ The Object Interaction Ray to be able to interact with objects with a specific i
 
 # Source
 
-* [Interaction Ray (Input Parser)](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Player/Input%20Parser/InputParser.cs)
-* [Interactable Object](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
+* [Interaction Ray (Input Parser)](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Player/Input%20Parser/InputParser.cs)
+* [Interactable Object](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/InteractableObject.cs)
