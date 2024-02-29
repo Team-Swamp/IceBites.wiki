@@ -7,7 +7,7 @@ The Object Interaction Ray to be able to interact with objects with a specific i
 | Methods | Return | Description |
 | ---------|----------|----------|
 | - `GetMousePosition` | `Vector3` | Gets the position of the mouse / finger on the touchscreen |
-| - `Interact` | void | Shoots out a raycast in the direction of GetMousePosition, that when it hits an object with the INTERACTABLE_TAG invokes an event |
+| - `Interact` | `void` | Shoots out a raycast in the direction of GetMousePosition, that when it hits an object with the INTERACTABLE_TAG invokes an event |
 
 | Events | Description |
 | ---------|----------|
