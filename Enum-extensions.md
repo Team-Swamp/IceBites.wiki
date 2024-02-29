@@ -36,10 +36,10 @@ Write by - Bas
 
 # Source
 ## Static class
-[EnumExtensions.cs](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/Extensions/EnumExtensions.cs)
+[EnumExtensions.cs](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Extensions/EnumExtensions.cs)
 
 ## Attributes
-1. [CharValue](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/Attributes/CharValue.cs)
-2. [StringValue](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/Attributes/StringValue.cs)
-3. [Vector2Value](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/Attributes/Vector2Value.cs)
-4. [Vector3Value](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
+1. [CharValue](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/CharValue.cs)
+2. [StringValue](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/StringValue.cs)
+3. [Vector2Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector2Value.cs)
+4. [Vector3Value](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Attributes/Vector3Value.cs)
