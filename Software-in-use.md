@@ -1,10 +1,10 @@
 # General software
 
 ## Unity
-This is our game engine of choose. This is the one we have the most experience in.
+This is our game engine of choice. This is the one we have the most experience in.
 
 * Why not Unreal?
-  * 2/3 developers 1/3 artist in the team have not used Unreal.
+  * 2/3 developers and 1/3 artist in the team have not used Unreal.
 * Why not Godot?
   * Nobody has used this yet.
 
@@ -24,7 +24,7 @@ This used for art assets and documentation.
 This is used for planning and daily scrum. [project board](https://trello.com/b/KQocHShR/IceBites)
 
 ## Spotify
-We like music, so we have a playlist toghter we listin during our exames.
+We like music, so we have a playlist we listen to together during our exams.
 
 # Art software
 
@@ -35,7 +35,7 @@ The 3D software we use to make models.
 We use this to texture our models.
 
 ## Miro
-This is used for [style guild](https://miro.com/app/board/uXjVNuSanqo=/).
+This is used for [style guide](https://miro.com/app/board/uXjVNuSanqo=/).
 
 # Dev software
 
