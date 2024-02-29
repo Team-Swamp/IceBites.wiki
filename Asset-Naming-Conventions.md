@@ -158,6 +158,8 @@ All meshes in 3ds Max are lowercase to differentiate them from their FBX export.
 | Texture                 | T_         |            |                                |
 | Texture (Diffuse/Albedo/Base Color)| T_ | _D      |                                |
 | Texture (Normal)        | T_         | _N         |                                |
+| Texture (Metallic)        | T_         | _MT         |                                |
+| Texture (Height)        | T_         | _H         |                                |
 | Texture (Roughness)     | T_         | _R         |                                |
 | Texture (Alpha/Opacity) | T_         | _A         |                                |
 | Texture (Ambient Occlusion) | T_     | _AO      |                                |
