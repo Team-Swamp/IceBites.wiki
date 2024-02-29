@@ -21,7 +21,7 @@ With this we will make the sprint reviews presentations.
 This used for art assets and documentation.
 
 ## Trello
-This is used for planning and daily scrum. [project board](https://trello.com/b/KQocHShR/project-voodoo)
+This is used for planning and daily scrum. [project board](https://trello.com/b/KQocHShR/IceBites)
 
 ## Spotify
 We like music, so we have a playlist toghter we listin during our exames.
