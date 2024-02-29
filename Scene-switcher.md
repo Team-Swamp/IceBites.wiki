@@ -18,6 +18,6 @@ Writen by - Bas
 
 # Source
 
-You want to see how it works [SceneSwitcher.cs](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/Framework/SceneSwitcher.cs).
+You want to see how it works [SceneSwitcher.cs](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/SceneSwitcher.cs).
 
 
