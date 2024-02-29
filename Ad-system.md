@@ -18,5 +18,5 @@ Writen by - Bas
 
 # Source
 You want to see how it works look at the following scripts:
-* [Ad system](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/UI/Ads/AdSystem.cs)
-* [CrossButton](https://github.com/Team-Swamp/Project-VooDoo/blob/develop/Assets/Scripts/UI/Ads/CrossButton.cs) - unused
+* [Ad system](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/UI/Ads/AdSystem.cs)
+* [CrossButton](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/UI/Ads/CrossButton.cs) - unused
