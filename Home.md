@@ -1,4 +1,4 @@
-Welcome to the Project-VooDoo wiki! A game about a penguin restaurant, Ice Bites.
+Welcome to the Ice Bites wiki! A game about a point and click penguin restaurant.
 
 | Link | Description |
 | ---------|----------|
