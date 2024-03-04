@@ -14,9 +14,9 @@ The Object Interaction Ray to be able to interact with objects with a specific i
 | `onInteract` | The event that triggers when the ray from Interact collides with this object. |
 
 <details>
-  <summary>Interaction Ray Code</summary>
-  
-  ![image](https://github.com/Team-Swamp/Project-VooDoo/assets/70641223/3d4f2ec0-70c8-45e2-a19b-dca3eeae7516)
+  <summary>Interaction Ray Preview</summary>
+ 
+  ![InteractRaygif](https://github.com/Team-Swamp/IceBites/assets/70641223/2c7f4aac-3282-4ef1-930b-981683a2d5b6)
 </details>
 
 # Source
