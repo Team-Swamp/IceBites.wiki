@@ -329,6 +329,16 @@ enum ExampleEnum
     SECOND_CONSTANT
 }
 ```
+Always have the default type at the top.
+
+```cs
+enum CookedState
+{
+    NONE,
+    RAW,
+    COOKED
+}
+```
 
 ------
 ### If statements
