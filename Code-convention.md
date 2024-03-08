@@ -15,7 +15,7 @@ Also try to make your code [DRY (Dont Repeat Yourself)](https://en.wikipedia.org
 - [Loops](#loops)
 - [Scriptable object](#scriptable-object)
 - [Styling](#styling)
-    - [Namespaces](#namespaces)
+    - [Namespaces](#namespaces-style)
     - [Bracket Placement](#bracket-placement)
     - [If statement and loop](#if-statement-and-loop)
     - [Regions](#regions)
@@ -456,7 +456,7 @@ Code style is a personal preference. It is needed for a group project, so here i
 
 Want to look at a [class with good code style](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/SceneSwitcher.cs)?
 
-#### Namespaces
+#### Namespaces style
 There needs to be line between the namespaces in use and the current namespace.
 ```cs
 using System;
