@@ -1,12 +1,17 @@
 Welcome to the Ice Bites wiki! A game about a point and click penguin restaurant.
 
-| Link | Description | Notes |
+| Links | Description |
+| ---------|----------|
+| [The Team](https://github.com/Team-Swamp/IceBites/wiki/The-Team) | Here is a list of the team members with their rolls and what they have made |
+| [Asset Naming Conventions](https://github.com/Team-Swamp/IceBites/wiki/Asset-Naming-Conventions) | An in depth convention for naming files |
+| [Code Convention](https://github.com/Team-Swamp/IceBites/wiki/Code-convention) | A code convention used for this project |
+| [Definition of done](https://github.com/Team-Swamp/IceBites/wiki/Definition-of-done) | When is something done? Here a list of criterias of the definition of done. |
+| [Functional Design](https://github.com/Team-Swamp/IceBites/wiki/Functional-Design) | A description about how to play the game |
+| [Git workflow](https://github.com/Team-Swamp/IceBites/wiki/Git-workflow) | This is our git workflow, with branchnaming |
+| [Technical Design](https://github.com/Team-Swamp/IceBites/wiki/Technical-Design) | An in depth explanation of how complex systems work in the game |
+
+| Outside links| Description | Notes |
 | ---------|----------|----------|
-| [The Team](https://github.com/Team-Swamp/IceBites/wiki/The-Team) | Here is a list of the team members with their rolls and what they have made | |
-| [Asset Naming Conventions](https://github.com/Team-Swamp/IceBites/wiki/Asset-Naming-Conventions) | An in depth convention for naming files | |
-| [Code Convention](https://github.com/Team-Swamp/IceBites/wiki/Code-convention) | A code convention used for this project | |
-| [Definition of done](https://github.com/Team-Swamp/IceBites/wiki/Definition-of-done) | When is something done? Here a list of criterias of the definition of done. | |
-| [Git workflow](https://github.com/Team-Swamp/IceBites/wiki/Git-workflow) | This is our git workflow, with branchnaming | |
 | [Github repo](https://github.com/Team-Swamp/IceBites) | The github repo of our project. |  |
 | [Trello board](https://trello.com/b/KQocHShR/IceBites) | The trello board of our project. |  |
 | [Style guild](https://miro.com/app/board/uXjVNuSanqo=/) | Style guild for the project. |  |
