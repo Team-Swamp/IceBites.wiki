@@ -3,8 +3,6 @@ The main mechanic of the game is cooking. It's a system that lets you hold ingre
 
 # Usage
 
-## UML
-
 ## Dishes flowchart
 ```mermaid
 ---
@@ -14,7 +12,17 @@ flowchart TD
     Sushi([Sushi])
     FT([Fish taco])
     FB([Fish burger])
+    IC([Iced coffee])
+    IT([Iced tea])
+    IW([Iced water])
+    FS([Fish smoothie])
+    C([Cupcake])
 
+    Blender-->FS
+    Coffee-machine-->IC;
+    Coffee-machine-->IT;
+    Coffee-machine-->IW;
+    Display-window-->C;
     Cooked-fish-->FB;
     Get-ingredient-from-basket-->Raw-fish;
     Raw-fish-->|Grill|Cooked-fish;
@@ -27,6 +35,8 @@ flowchart TD
     Raw-fish-->Sushi;
     Seaweed-->Sushi;
 ```
+
+## UML
 
 ```mermaid
 ---
