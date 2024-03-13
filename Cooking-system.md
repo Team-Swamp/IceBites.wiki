@@ -4,6 +4,30 @@ The main mechanic of the game is cooking. It's a system that lets you hold ingre
 # Usage
 
 ## UML
+
+## Dishes flowchart
+```mermaid
+---
+title: Dishes flowchart.
+---
+flowchart TD
+    Sushi([Sushi])
+    FT([Fish taco])
+    FB([Fish burger])
+
+    Cooked-fish-->FB;
+    Get-ingredient-from-basket-->Raw-fish;
+    Raw-fish-->|Grill|Cooked-fish;
+    Get-ingredient-from-basket-->Bread;
+    Bread-->FB;
+    Get-ingredient-from-basket-->Tacoshell;
+    Tacoshell-->FT;
+    Cooked-fish-->FT;
+    Get-ingredient-from-basket-->Seaweed;
+    Raw-fish-->Sushi;
+    Seaweed-->Sushi;
+```
+
 ```mermaid
 ---
 title: Cooking
@@ -64,12 +88,14 @@ classDiagram
         - Awake()
         + SetOrPickUpItem()
         + SetIngredient()
-        
-        
-        
-        
-        
-        
+        + RemoveIngredient()
+        + ChangeCurrentIngredientState(int targetState)
+        + ChangeCurrentIngredientState(IngredientState targetState)
+        + CookFish()
+        + GiveHeldItem()
+        - Grill()
+        - CreateDish()
+        - FillDish(IngredientObject targetIngredient)
     }
     class RecipesHolder {
         - Recipe[] recipes
@@ -133,28 +159,6 @@ classDiagram
     InteractableObject <|-- KitchenAppliance
     Singleton <|-- RecipesHolder
     IngredientObjectEditor .. IngredientObject
-```
-## Dishes flowchart
-```mermaid
----
-title: Dishes flowchart.
----
-flowchart TD
-    Sushi([Sushi])
-    FT([Fish taco])
-    FB([Fish burger])
-
-    Cooked-fish-->FB;
-    Get-ingredient-from-basket-->Raw-fish;
-    Raw-fish-->|Grill|Cooked-fish;
-    Get-ingredient-from-basket-->Bread;
-    Bread-->FB;
-    Get-ingredient-from-basket-->Tacoshell;
-    Tacoshell-->FT;
-    Cooked-fish-->FT;
-    Get-ingredient-from-basket-->Seaweed;
-    Raw-fish-->Sushi;
-    Seaweed-->Sushi;
 ```
 
 # Source
