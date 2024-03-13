@@ -4,6 +4,8 @@ This is the functional design of Ice Bites.
 
 # Core gameplay
 
+You walk around the kitchen to collect ingredients. Combine the correct 2 ingridients to make a dish. Then you can give it to a customer and help de new one.
+
 ## Controlls
 It's a point-and-click mobile restaurant game. This means you control the game by pressing on the screen (or with the mouse if playing on PC). You press on kitchen appliances to do different things such as grill fish, combine ingredients to make a dish, and serve drinks. You do this all to fulfill orders for the customers; you can also click on them to take and give their order.
 
