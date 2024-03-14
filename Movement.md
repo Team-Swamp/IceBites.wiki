@@ -25,8 +25,6 @@ Both player movement and NPC movement inherit the basemovement class. Ontop of t
 
 Down below are links to the script if u wanna take a closer look.
 
-[Base Movement](https://github.com/Team-Swamp/IceBites/blob/1bdfcb936b635b0c145aef807b72720cda6546b9/Assets/Scripts/Framework/BaseMovement.cs)
-
-[Player Movement](https://github.com/Team-Swamp/IceBites/blob/1bdfcb936b635b0c145aef807b72720cda6546b9/Assets/Scripts/Player/Movement/PlayerMovement.cs)
-
-[NPC Movement](https://github.com/Team-Swamp/IceBites/blob/1bdfcb936b635b0c145aef807b72720cda6546b9/Assets/Scripts/NPC/NpcMovement.cs)
+* [Base Movement](https://github.com/Team-Swamp/IceBites/blob/1bdfcb936b635b0c145aef807b72720cda6546b9/Assets/Scripts/Framework/BaseMovement.cs)
+* [Player Movement](https://github.com/Team-Swamp/IceBites/blob/1bdfcb936b635b0c145aef807b72720cda6546b9/Assets/Scripts/Player/Movement/PlayerMovement.cs)
+* [NPC Movement](https://github.com/Team-Swamp/IceBites/blob/1bdfcb936b635b0c145aef807b72720cda6546b9/Assets/Scripts/NPC/NpcMovement.cs)
