@@ -12,5 +12,5 @@ ScoreManager.cs
 
 # Source
 
-[NPC Ordering Wiki](https://github.com/Team-Swamp/IceBites/wiki/NPC-ordering)
-[ScoreManager Script](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/ScoreManager.cs)
+* [NPC Ordering Wiki](https://github.com/Team-Swamp/IceBites/wiki/NPC-ordering)
+* [ScoreManager Script](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/ScoreManager.cs)
