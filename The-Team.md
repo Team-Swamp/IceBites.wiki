@@ -12,7 +12,7 @@ This is a list of the team members with their rolls and what they have made.
 Has made:
 
 * [Ad system](https://github.com/Team-Swamp/IceBites/wiki/Ad-system)
-* [Cooking system](https://github.com/Team-Swamp/IceBites/wiki/Cooking-system)
+* [Cooking system & held items](https://github.com/Team-Swamp/IceBites/wiki/Cooking-system-&-held-items)
 * [Enum extensions](https://github.com/Team-Swamp/IceBites/wiki/Enum-extensions)
 * [NPC ordering](https://github.com/Team-Swamp/IceBites/wiki/NPC-ordering)
 * [Scene switcher](https://github.com/Team-Swamp/IceBites/wiki/Scene-switcher)
