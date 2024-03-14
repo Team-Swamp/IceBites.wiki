@@ -5,6 +5,7 @@ The animation controller is a simple script that controls the animations of eith
 Written by - William
 
 # Usage
+The script requires a component of the type Animator. Otherwise it will not function properly
 
 | `Methods` | `Return` | `Description` |
 | --- | --- | --- |
