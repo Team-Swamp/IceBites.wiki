@@ -3,6 +3,8 @@
 ## Unity
 This is our game engine of choice. This is the one we have the most experience in.
 
+> Version: [2021.3.18](https://unity.com/releases/editor/whats-new/2021.3.18)
+
 * Why not Unreal?
   * 2/3 developers and 1/3 artist in the team have not used Unreal.
 * Why not Godot?
