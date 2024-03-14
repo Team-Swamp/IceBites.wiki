@@ -38,3 +38,4 @@ Has made:
 
 - [Movement](https://github.com/Team-Swamp/IceBites/wiki/Movement)
 - [Menu's](https://github.com/Team-Swamp/IceBites/wiki/Menu's)
+- [Animation Controller](https://github.com/Team-Swamp/IceBites/wiki/Animation-Controller)
