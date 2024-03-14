@@ -9,11 +9,9 @@ The script requires a component of the type Animator. Otherwise it will not func
 
 | Methods | Return | Description |
 | --- | --- | --- |
-| +`PlayAnimation(string animation)` | `Void` | Play's an animation by activating the trigger given as a string |
-| -`IsValidAnimation(string animationName)` | `Bool` | Checks if the animation trigger exists. |
+| + `PlayAnimation(string animation)` | `void` | Play's an animation by activating the trigger given as a string |
+| - `IsValidAnimation(string animationName)` | `bool` | Checks if the animation trigger exists. |
 
 # Source
 
-If u wish to take a closer look at the script
-
-[Animation Controller](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Animation/AnimationController.cs)
+If u wish to take a closer look at the script [Animation Controller](https://github.com/Team-Swamp/IceBites/blob/develop/Assets/Scripts/Framework/Animation/AnimationController.cs).
