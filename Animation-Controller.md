@@ -7,7 +7,7 @@ Written by - William
 # Usage
 The script requires a component of the type Animator. Otherwise it will not function properly
 
-| `Methods` | `Return` | `Description` |
+| Methods | Return | Description |
 | --- | --- | --- |
 | +`PlayAnimation(string animation)` | `Void` | Play's an animation by activating the trigger given as a string |
 | -`IsValidAnimation(string animationName)` | `Bool` | Checks if the animation trigger exists. |
