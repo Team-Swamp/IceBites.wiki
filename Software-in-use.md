@@ -8,6 +8,9 @@ This is our game engine of choice. This is the one we have the most experience i
 * Why not Godot?
   * Nobody has used this yet.
 
+## Github desktop
+We use this to push, pull and fix merge conflicts on this repo.
+
 ## Teams
 Here we will share our presentations and documents. Also used for outside connections.
 
