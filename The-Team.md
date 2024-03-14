@@ -28,6 +28,7 @@ Has made:
 Has made:
 
 * [Object Interaction Ray](https://github.com/Team-Swamp/IceBites/wiki/Object-Interaction-Ray)
+* [Score System](https://github.com/Team-Swamp/IceBites/wiki/Score-System)
 
 # Taquila
 
