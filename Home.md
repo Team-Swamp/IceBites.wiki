@@ -1,4 +1,4 @@
-Welcome to the Ice Bites wiki! A game about a point and click penguin restaurant.
+Welcome to the Ice Bites wiki! A game about a point and click penguin restaurant. Cook dishes and serve them to the customers. Cook dishes by combining 2 ingredients on the cutting table.
 
 | Links | Description |
 | ---------|----------|
