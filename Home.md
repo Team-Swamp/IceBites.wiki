@@ -8,6 +8,7 @@ Welcome to the Ice Bites wiki! A game about a point and click penguin restaurant
 | [Definition of done](https://github.com/Team-Swamp/IceBites/wiki/Definition-of-done) | When is something done? Here's a list of criteria of the definition of done. |
 | [Functional Design](https://github.com/Team-Swamp/IceBites/wiki/Functional-Design) | A description about how to play the game |
 | [Git workflow](https://github.com/Team-Swamp/IceBites/wiki/Git-workflow) | This is our git workflow, with branch naming |
+| [Software in use](https://github.com/Team-Swamp/IceBites/wiki/Software-in-use) | Here a list of the software we use to make this project |
 | [Technical Design](https://github.com/Team-Swamp/IceBites/wiki/Technical-Design) | An in depth explanation of how complex systems work in the game |
 
 | Outside links| Description | Notes |
