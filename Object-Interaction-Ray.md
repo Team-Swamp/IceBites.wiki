@@ -1,6 +1,7 @@
 # Overview
+The Object Interaction Ray is a versatile tool designed to enhance gameplay across various platforms, including PC, mobile, and tablet devices. With its universal functionality, players can seamlessly click and interact with in-game elements, ensuring a smooth and immersive gaming experience regardless of the device they're using. This intuitive feature adds depth and engagement to gameplay, allowing users to effortlessly navigate and engage with the virtual world at their fingertips.
 
-The Object Interaction Ray to be able to interact with objects with a specific interactable tag.
+> Also on the [Technical Design page](https://github.com/Team-Swamp/IceBites/wiki/Technical-Design#object-interaction-ray).
 
 # Usage
 
