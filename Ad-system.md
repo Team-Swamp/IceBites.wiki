@@ -1,6 +1,5 @@
 # Overview
-Our advertising system is straightforward and effective, ensuring client satisfaction with minimal hassle. It's designed to meet the needs of our clients efficiently, providing them with the exposure they seek without unnecessary complexity. With simplicity at its core, our system streamlines the advertising process for a seamless experience.
-
+Our ad system is designed with simplicity in mind, randomly selecting an ad from the list to display when prompted. When triggered, the ad appears as a pop-up with a cross button for easy closure. This button gradually fills up clockwise, providing users with a clear indication of when they can close the ad at their convenience.
 Writen by - Bas
 
 # Usage
