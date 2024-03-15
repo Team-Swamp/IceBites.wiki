@@ -72,6 +72,15 @@ Has made:
 Has made:
 
 <details>
+  <summary>Bar</summary>
+  
+  ![Artsheet_Bar_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/112de746-37e4-49c4-bb59-7d0776fb8526)
+  ![Artsheet_Bar_Textures_1_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/24da0c21-fe77-4b6e-b538-50c76d65d955)
+  ![Artsheet_Bar_Textures_2_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/3026d74a-e02e-4338-9702-f2874db37d77)
+  ![Artsheet_Bar_Topologie_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/93ece792-5d95-4e3b-b448-2598012ea0bd)
+</details>
+
+<details>
   <summary>Benche</summary>
   
   ![Artsheet_Banken_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/4340fd49-8c1c-4164-a105-571f59798fed)
@@ -96,6 +105,22 @@ Has made:
 </details>
 
 <details>
+  <summary>Enviroment</summary>
+
+  ![Artsheet_Enviroment_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/981726ba-cf6b-42e8-b4e0-392cccf75301)
+  ![Artsheet_Enviroment_Textures_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/e6deee31-48ce-49ec-b095-cf0a3c03143c)
+  ![Artsheet_Enviroment_Topologie_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/d027c490-4bb4-4543-988b-89013d57c79d)
+</details>
+
+<details>
+  <summary>Lamp</summary>
+
+  ![Artsheet_Lamp_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/2c393c32-f4a4-482d-96e8-de9fe2dcc7d9)
+  ![Artsheet_Lamp_Textures_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/341b4df1-fd29-4257-86a5-d4cd0783ad0e)
+  ![Artsheet_Lamp_Topologie_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/af6dcca6-4b0a-4c87-93f3-b0f59cddf750)
+</details>
+
+<details>
   <summary>Table</summary>
 
   ![Artsheet_Tafel_Lisa_van_Boven](https://github.com/Team-Swamp/IceBites/assets/70578065/94598ba4-5e1d-461f-812c-1f1858da6f1c)
@@ -111,6 +136,19 @@ Has made:
 * [Score System](https://github.com/Team-Swamp/IceBites/wiki/Score-System)
 
 # Taquila
+Has made:
+
+<details>
+  <summary>Cutlery</summary>
+  
+  ![proj1_bestek_artsheet](https://github.com/Team-Swamp/IceBites/assets/70578065/d6b2b293-1bab-4024-9103-049f908c4b94)
+</details>
+
+<details>
+  <summary>Drinks</summary>
+  
+  ![proj1_drinken_artsheet](https://github.com/Team-Swamp/IceBites/assets/70578065/60b18b06-c5ad-45a5-8790-cf7e13862ca5)
+</details>
 
 # William
 
