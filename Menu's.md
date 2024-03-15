@@ -4,7 +4,57 @@ The UI scripts I made serve 2 purposes. The settings script's purpose is loading
 
 # Usage
 
-## Settings:
+## Flowchart
+
+```mermaid
+---
+title: Settings Menu
+---
+
+graph TD;
+    Start((Start)) --> LoadSettings(Load Settings);
+    LoadSettings -->|If mobile| LoadMobileSettings(Load Mobile Settings);
+    LoadSettings --> PopulateResolutions(Populate Resolutions);
+    LoadSettings --> SetHighestQuality(Set Highest Quality);
+    LoadSettings --> SetVolume(Set Volume);
+    LoadSettings --> SetQuality(Set Quality);
+    LoadSettings --> SetFullscreen(Set Fullscreen);
+    LoadSettings -->|If mobile| SetRatio(Set Ratio);
+    LoadSettings -->|If mobile| todo(Fix Error);
+    LoadSettings --> SetResolution(Set Resolution);
+    LoadMobileSettings --> SetHighestQuality;
+    LoadMobileSettings --> DeleteAll(Delete All PlayerPrefs);
+    LoadMobileSettings --> HideResolutionDropdown(Hide Resolution Dropdown);
+    LoadMobileSettings --> HideFullScreen(Hide FullScreen);
+    PopulateResolutions --> GetResolutions(Get Screen Resolutions);
+    GetResolutions --> AddOptions(Add Options to Resolutions Dropdown);
+    AddOptions --> SetDefaultValue(Set Default Value of Resolutions Dropdown);
+    SetVolume --> SetAudioVolume(Set Audio Volume);
+    SetQuality --> SetGraphicsQuality(Set Graphics Quality);
+    SetFullscreen --> SetScreenMode(Set Screen Mode);
+    SetResolution --> LoadSettings;
+
+```
+
+```mermaid
+---
+title: Switch Menus
+---
+graph TD;
+    Start((Start)) --> TogglePauseGame(Toggle Pause Game);
+    TogglePauseGame -->|If paused| ResumeGame(Resume Game);
+    TogglePauseGame -->|If not paused| PauseGame(Pause Game);
+    PauseGame --> PausingEvent(Pausing Event);
+    PausingEvent --> HideMenu(Hide Menu);
+    PausingEvent --> ActivateMenu(Activate Menu);
+
+    End --> SetAndLoadScene(Set And Load Scene);
+    SetAndLoadScene --> SetAndLoadAsyncScene(Set And Load Async Scene);
+    SetAndLoadAsyncScene --> Quit(Quit);
+
+```
+
+## Settings
 
 | Methods | Return | Description |
 | --- | --- | --- |
@@ -18,7 +68,7 @@ The UI scripts I made serve 2 purposes. The settings script's purpose is loading
 | `GetDefaultResolution()` | `void` | This gets the highest possible resolution it can get and then sets that as its default |
 | `PopulateResolutions()` | `void` | This will fill the Resolution Dropdown with all the possible Resolutions it can find that are on the device. |
 
-## MenuSwitcher:
+## Menu Switcher
 
 | Method | Return | Description |
 | --- | --- | --- |
