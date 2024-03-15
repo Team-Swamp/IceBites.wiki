@@ -18,19 +18,42 @@ classDiagram
         # UnityEvent onStartedMoving
         # UnityEvent onStopMoving
         # IEnumerator MoveTowardsGridPoint<T>(T points)
-        # void StartMoving<T>(T targetPoint)
-        # void RotateToWalkPoint(Vector3 newPos)
+        # StartMoving<T>(T targetPoint)
+        # RotateToWalkPoint(Vector3 newPos)
     }
     class PlayerMovement{
         - UnityEvent activateMovingProtocol
-        + void StartMoving(int playerPoints)
-        + void StartMovingEvent()
+        + StartMoving(int playerPoints)
+        + StartMovingEvent()
     }
     class NpcMovement{
-        + void StartMoving(int npcPoints)
+        + StartMoving(int npcPoints)
     }
     BaseMovement <|-- PlayerMovement
     BaseMovement <|-- NpcMovement
+```
+## Flowchart
+
+```mermaid
+---
+title: Movement
+---
+flowchart TB
+
+    subgraph BaseMovement
+        MoveTowardsGridPoint[MoveTowardsGridPoint]
+        StartMoving[StartCoroutine GridPoint]
+        RotateToWalkPoint
+    end
+
+    Start --> StartMovingEvent
+    StartMovingEvent --> StartMoving
+    StartMoving --> MoveTowardsGridPoint
+    MoveTowardsGridPoint --> RotateToWalkPoint
+    RotateToWalkPoint --> StopMoving
+    StopMoving --> End
+
+
 ```
 
 ## Base Movement
