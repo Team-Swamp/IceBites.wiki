@@ -12,12 +12,6 @@ The Object Interaction Ray empowers players to freely navigate and explore the k
 ## Cooking System
 Cooking takes center stage in the game, offering players a hands-on experience where they can handle ingredients, cook fish, and combine elements to create various dishes. The main gameplay revolves around preparing these dishes to serve to customers. Below, you'll find a simple flowchart guiding you through the steps of making each dish. Enjoy the process of culinary creation as you dive into the world of cooking and cater to the tastes of your virtual clientele.
 
-<details>
-  <summary>In game cooking image</summary>
- 
-  ![image](https://github.com/Team-Swamp/IceBites/assets/70578065/3cd150ef-4a51-487b-a3ea-a3721b3d4eb7)
-</details>
-
 ```mermaid
 ---
 title: Dishes flowchart.
@@ -49,3 +43,5 @@ flowchart TD
     Raw-fish-->Sushi;
     Seaweed-->Sushi;
 ```
+
+![image](https://github.com/Team-Swamp/IceBites/assets/70578065/3cd150ef-4a51-487b-a3ea-a3721b3d4eb7)
