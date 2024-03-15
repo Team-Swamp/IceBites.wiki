@@ -1,5 +1,6 @@
 # Overview
 Our ad system is designed with simplicity in mind, randomly selecting an ad from the list to display when prompted. When triggered, the ad appears as a pop-up with a cross button for easy closure. This button gradually fills up clockwise, providing users with a clear indication of when they can close the ad at their convenience.
+
 Writen by - Bas
 
 # Usage
