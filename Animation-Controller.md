@@ -23,7 +23,7 @@ graph TD;
 
 ## Animation Controller
 
-The script requires a component of the type Animator. Otherwise it will not function properly
+The script requires a component of the type Animator. Otherwise it will not function.
 
 | Methods | Return | Description |
 | --- | --- | --- |
