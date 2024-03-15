@@ -5,6 +5,24 @@ The animation controller is a simple script that controls the animations of eith
 Written by - William
 
 # Usage
+
+## Flowchart
+
+```mermaid
+---
+title: Animation Controller
+---
+graph TD;
+    A[Start] --> B{Animator Assigned?};
+    B -->|Yes| C[Play Animation];
+    B -->|No| D(Error: No Animator Assigned);
+    C --> E{Valid Animation?};
+    E -->|Yes| F(Set Trigger);
+    E -->|No| G(Error: Invalid Animation);
+```
+
+## Animation Controller
+
 The script requires a component of the type Animator. Otherwise it will not function properly
 
 | Methods | Return | Description |
