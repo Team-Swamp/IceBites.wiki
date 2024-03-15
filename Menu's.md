@@ -71,10 +71,10 @@ graph TD;
 
 | Method | Return | Description |
 | --- | --- | --- |
-| `=HideMenu(Gameobject)` | `void` | This will hide a specific Gameobject that is given through a unity event |
-| `=ActivateMenu(Gameobject)` | `void` | This will reveal/activate a specific Gameobject that is given through a unity event. |
-| `=TogglePauseGame()` | `void` | This will check if the game is paused, if it is not it will stop the timescale |
-| `=PausingEvent()` | `void` | This will invoke the PausingGame event which allows us to easily add what should happen once the game is paused. |
+| `+HideMenu(Gameobject)` | `void` | This will hide a specific Gameobject that is given through a unity event |
+| `+ActivateMenu(Gameobject)` | `void` | This will reveal/activate a specific Gameobject that is given through a unity event. |
+| `+TogglePauseGame()` | `void` | This will check if the game is paused, if it is not it will stop the timescale |
+| `+PausingEvent()` | `void` | This will invoke the PausingGame event which allows us to easily add what should happen once the game is paused. |
 
 # Source
 
