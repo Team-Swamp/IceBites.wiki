@@ -1,5 +1,5 @@
 # Overview
-A simple ad system to satisfy the client.
+Our advertising system is straightforward and effective, ensuring client satisfaction with minimal hassle. It's designed to meet the needs of our clients efficiently, providing them with the exposure they seek without unnecessary complexity. With simplicity at its core, our system streamlines the advertising process for a seamless experience.
 
 Writen by - Bas
 
