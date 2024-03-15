@@ -2,10 +2,10 @@ This is a list of the team members with their rolls and what they have made.
 
 * [Bas de Reus](#bas) - Lead developer
 * [Dylan Vermeulen](#dylan) - Lead artist
-* [Lisa van Boven](#lisa) - Scrummaster & Artist
-* [Martijn van der Meer](#martijn) - Product owner & Developer
+* [Lisa van Boven](#lisa) - Scrummaster & artist
+* [Martijn van der Meer](#martijn) - Product owner & developer
 * [Taquila van Houwelingen](#taquila) - Artist
-* [William Soijer](#william) - Technical artist & Developer
+* [William Soijer](#william) - Technical artist & developer
 
 # Bas
 
